@@ -1,0 +1,54 @@
+
+ECOMMERCE CUSTOMER SUPPORT KNOWLEDGE BASE
+Document Type: Demonstration FAQ
+Version: 1.0
+
+1. ORDER STATUS
+
+Customers can request order status using their marketplace order ID.
+The support team should verify the order ID against the available order records.
+Possible order statuses include Processing, Shipped, Delivered, Cancelled and Returned.
+Never provide an order status unless it is confirmed by an available order record.
+
+2. SHIPPING AND DELIVERY
+
+A shipped order may have a tracking ID.
+Customers can use the tracking ID to follow shipment progress through the relevant marketplace.
+Estimated delivery dates must be taken from verified order information.
+Do not promise a delivery date that has not been confirmed.
+
+3. RETURN POLICY
+
+Return eligibility depends on the marketplace, product category, seller policy and applicable marketplace rules.
+Before confirming return eligibility, verify the order delivery date and the relevant marketplace policy.
+Do not approve a return request without the required verification.
+
+4. REFUND PROCESS
+
+The general refund process is:
+- Customer submits a return or refund request.
+- Seller or marketplace reviews the request.
+- Returned products may undergo inspection.
+- Approved refunds are processed through the applicable payment method or marketplace wallet.
+- Refund timelines depend on marketplace and payment provider policies.
+
+5. CUSTOMER COMMUNICATION
+
+Use professional, polite and empathetic language.
+Acknowledge the customer's concern.
+Provide only verified information.
+Ask for the order ID when it is missing.
+Never invent tracking details, refund status, policies or delivery commitments.
+
+6. ESCALATION
+
+Escalate cases when:
+- An order cannot be located.
+- Shipment information is unavailable.
+- A return or refund request requires manual review.
+- The customer reports a damaged or incorrect product.
+- The available information is insufficient to resolve the issue.
+
+IMPORTANT:
+This is demonstration knowledge for the buildathon project.
+It is not an official Shopee, Lazada, TikTok Shop or Amazon policy document.
